@@ -8,11 +8,12 @@
 
 ### Keyboard-first catch-ups
 
-https://github.com/user-attachments/assets/1ffb1817-d808-4017-915c-c6dc2ef21f20
+https://github.com/user-attachments/assets/67718f35-12d4-4dc7-be67-088f297872b1
 
-Watch the Home walkthrough: select contacts, log a connection, queue a draft and
-snooze reminders. The recording uses public-figure demo contacts and simulated
-messaging; no messages are sent.
+A 30-second tour: work through who you are overdue to talk to, filter your
+contacts, search names, notes and messages, and open a profile. Every contact,
+portrait and conversation in the recording is invented, and the message handoff
+is simulated, so nothing is sent.
 
 <details>
 <summary>More screenshots</summary>
